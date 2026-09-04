@@ -52,3 +52,45 @@ By the end of this course, you will be able to:
 - ✅ Build secure, scalable, and resilient Azure cloud and AI architectures
 
 ---
+
+## 📚 Table of Contents
+
+## 1. Introduction to Cloud and AI Security
+
+This section introduces the fundamentals of cloud and AI security — shared responsibility, common security challenges, security principles, and the foundations required to understand modern cloud and AI security.
+
+📂 **[Explore → Introduction to Cloud and AI Security](./01%20Introduction%20to%20Cloud%20and%20AI%20Security/)**
+
+---
+
+## 2. Azure Security Fundamentals
+
+This section introduces the Azure security foundation — Azure security architecture, resource security, identity, networking, data, compute, and the major security services available in Microsoft Azure.
+
+📂 **[Explore → Azure Security Fundamentals](./02%20Azure%20Security%20Fundamentals/)**
+
+---
+
+## 3. Microsoft Security Fundamentals
+
+This section provides an overview of the Microsoft security ecosystem — Microsoft Entra ID, Microsoft Defender, Microsoft Sentinel, Microsoft Purview, Microsoft Defender XDR, and Microsoft Security Copilot.
+
+📂 **[Explore → Microsoft Security Fundamentals](./03%20Microsoft%20Security%20Fundamentals/)**
+
+---
+
+## 4. Core Security Concepts
+
+This section covers the core security principles used throughout cloud security — confidentiality, integrity, availability, authentication, authorization, least privilege, defense in depth, Zero Trust, encryption, monitoring, and incident response.
+
+📂 **[Explore → Core Security Concepts](./04%20Core%20Security%20Concepts/)**
+
+---
+
+## 5. AI Security Fundamentals
+
+This section introduces the security fundamentals of AI workloads — AI applications, AI agents, AI data and identities, attack surfaces, common AI security risks, guardrails, and AI security monitoring.
+
+📂 **[Explore → AI Security Fundamentals](./05%20AI%20Security%20Fundamentals/)**
+
+---
