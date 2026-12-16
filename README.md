@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/SC-500.png" alt="Azure Cloud and AI Security Zero to Hero Banner" width="100%"/>
+<img src="./assets/cloudsec.png" alt="Azure Cloud and AI Security Zero to Hero Banner" width="100%"/>
 
 # Azure Cloud and AI Security — Zero to Hero
 
